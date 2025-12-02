@@ -1,5 +1,5 @@
 # Build stage
-FROM --platform=$BUILDPLATFORM node:20 AS build
+FROM node:20 AS build
 
 # Accept build arguments for environment variables with defaults
 ARG UNSPLASH_KEY=DUMMY_UNSPLASH_KEY
